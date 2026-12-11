@@ -33,9 +33,8 @@ The component in `github.js` sets a loading status, checks `response.ok`, and di
 I would cache the last successful public repository response with a timestamp in `github.js`. On failure, the component would show cached entries labeled with their retrieval time and a retry button; without a cache it would show the existing error and direct GitHub link. I would use localStorage with guarded reads/writes and validate the stored data before rendering. The tradeoff is that cached data can be stale and consumes storage. I would test first-load failure, successful fetch followed by failure, corrupted cache, and successful retry replacing the cached timestamp.
 
 ### 5. AI code review
-Use the exact assignment prompt with the `load()` method from `github.js`. A maintainability strength is that the same method handles initial loading and retries. A possible improvement is separating the API request and response validation into a helper so the UI state logic is easier to read and test. The tradeoff is an additional function boundary. I would adopt the change only after testing success, HTTP errors, malformed responses and retry. Compare this proposed evaluation with the actual AI response and revise it accordingly.
 
-**Required:** embed your actual readable AI response screenshot here, commit it, and personalize your evaluation. Do not submit this placeholder.
+![AI Code Review](media/ai_review.jpg)
 
 ## Extra credit
 Deployed SPA: replace with your actual `/explorer/` HTTPS URL. `explorer.js` listens for submit, calls `preventDefault()`, reads the technology, and sends a POST to `https://api.oq-134b.site/validate-inputs` with `Content-Type: application/json` and `JSON.stringify({inputs:{language}})`. The response language drives `show()`, which renders results using the same project data. The URL query stores the filter; `restore()` handles refresh and popstate. Without preventDefault the browser would navigate/reload on form submission instead of retaining the SPA state. Verify live POST, failure/retry, direct result URL, refresh and Back/Forward after deployment.
