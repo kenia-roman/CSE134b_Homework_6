@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "ai-chatbot",
+    "title": "Enterprise Metadata AI Chatbot",
+    "summary": "An AI-powered metadata discovery tool developed during my LPL Financial internship.",
+    "language": "TypeScript",
+    "detail": "Integrated an Angular interface with an AWS Bedrock-backed chatbot, including API handling and chat history. The project explored how employees could discover enterprise metadata through a conversational interface."
+  },
+  {
+    "slug": "neoboard",
+    "title": "NeoBoard Dashboard",
+    "summary": "A student dashboard integrating Canvas data.",
+    "language": "TypeScript",
+    "detail": "Developed React and TypeScript dashboard features, collaborated with designers to translate Figma designs, and worked with Canvas REST API integration and token workflows."
+  },
+  {
+    "slug": "host-filtering",
+    "title": "Bioinformatics Host Filtering",
+    "summary": "Research on efficient filtering of sequencing reads.",
+    "language": "Python",
+    "detail": "Explored Bloom filter approaches to host filtering in bioinformatics, evaluating memory usage and filtering accuracy on sequencing datasets."
+  }
+]

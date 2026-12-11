@@ -1,0 +1,11 @@
+---
+layout: base.njk
+pagination:
+  data: projects
+  size: 1
+  alias: project
+permalink: "projects/{{ project.slug }}/index.html"
+eleventyComputed:
+  title: "{{ project.title }}"
+---
+<h1>{{ project.title }}</h1><p>{{ project.summary }}</p><p>{{ project.detail }}</p><p>Technology: {{ project.language }}</p><p><a href="/projects/">Back to projects</a></p>

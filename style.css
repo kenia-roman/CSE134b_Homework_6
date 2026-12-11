@@ -1,0 +1,291 @@
+ 
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@100..900&display=swap');
+
+:root {
+    --heading-font: 'Fraunces', sans-serif;
+    --body-font: 'Google Sans Flex', sans-serif;
+    --text-color: rgba(7, 7, 7, 0.692);
+    --section-spacing: 4rem;
+    color-scheme: light;
+    --background-color: #fff8f8;
+    --glow-pink: rgba(255, 140, 190, 0.65);
+    --glow-purple: rgba(179, 147, 233, 0.573);
+    --glow-peach: rgba(255, 214, 199, 0.466);
+    --glow-blue: rgba(94, 166, 197, 0.473);
+    --link-color: #d86a9a;
+}
+
+
+
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --background-color: #17121e;
+    --text-color: #f5eaf1;
+    --glow-pink: rgba(180, 52, 115, 0.38);
+    --glow-purple: rgba(112, 65, 185, 0.40);
+    --glow-peach: rgba(160, 75, 110, 0.20);
+    --glow-blue: rgba(55, 115, 155, 0.30);
+    --link-color: #ffb3d5;
+}
+
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--background-color);
+
+    background-image:
+        radial-gradient(
+            ellipse at 10% 5%,
+            var(--glow-pink),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 85% 95%,
+            var(--glow-purple),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 55% 5%,
+            var(--glow-peach),
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 15% 85%,
+            var(--glow-blue),
+            transparent 45%
+        );
+
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: var(--text-color);
+    line-height: 1.6;
+    font-family: var(--body-font);
+}
+
+h1, h2, h3, h4, p {
+    font-family: var(--heading-font);
+    text-align: center;
+
+}
+h1 {
+    font-size: 3rem;
+}
+
+h3 {
+    font-size: 1.5rem;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 10px;
+
+}
+
+nav a {
+    font-family: var(--body-font);
+    color: var(--text-color);
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+    padding: 0.5em 0.75em;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #d86a9a;
+    transform: scale(1.08);
+}
+
+
+
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#intro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: var(--section-spacing);
+    position: relative;
+    flex-direction: column;
+}
+
+#intro img{
+    transform: translateX(60px);
+}
+
+.name {
+    font-size: 5rem;
+    color: rgba(245, 44, 134, 0.393);
+    margin-bottom: 0px;
+    margin-top: 0%;
+}
+
+.subtitle {
+    font-size: 2.0rem;
+    color: rgba(250, 95, 165, 0.406);
+    margin-bottom: 0%;
+    margin-top: -7px;
+}
+
+
+a[href="#contact"] {
+    font-weight: bold;
+    color: #d86a9a;
+}
+
+section > h2 {
+    font-family: var(--heading-font);
+    font-size: 2rem;
+}
+
+h2 + p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible  {
+    outline: 3px solid #d86a9a;
+    outline-offset: 5px;
+    border-radius: 4px;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 600px) {
+
+    
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+
+
+   
+    .name {
+        font-size: 2.5rem;
+    }
+
+    
+    .subtitle {
+        font-size: 1.2rem;
+    }
+}
+
+.collage{
+    align-items: right;
+    display: flex;
+    width: 62rem;
+    margin-top: -90px;
+}
+
+.aboutme{
+    text-align: center;
+    margin-left: 15rem;
+    margin-right:15rem;
+    font-size: 1.5rem;
+    margin-top: -30px;
+    color:rgb(158, 65, 109);
+    margin-bottom: 15rem;
+}
+
+#contact{
+    text-align: center;
+}
+
+#contact a {
+    color: #d86a9a;
+    font-family: var(--body-font);
+    text-decoration: none;
+    font-weight: bold;
+
+}
+
+#contact a:hover {
+    color: #a82e65;
+    text-decoration: underline;
+}
+
+
+#theme-toggle {
+    font-family: var(--body-font);
+    background-color: transparent;
+    color: var(--text-color);
+    border: 2px solid var(--link-color);
+    border-radius: 25px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+}
+
+#theme-toggle:hover {
+    background-color: var(--link-color);
+    color: var(--background-color);
+}
+
+#theme-toggle[hidden] {
+    display: none;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation-duration: 0.5s;
+    animation-timing-function: ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    ::view-transition-old(root),
+    ::view-transition-new(root) {
+        animation: none;
+    }
+}
+
+/* Homework 5: parent-defined Web Component theme variables */
+fact-panel {
+  --fact-bg: rgba(255,255,255,.86);
+  --fact-text: #43253a;
+  --fact-border: #e9afca;
+  --fact-accent: #a52c71;
+  --fact-button-text: #fff;
+  --fact-focus: #a52c71;
+}
+:root[data-theme="dark"] fact-panel {
+  --fact-bg: #292035;
+  --fact-text: #fff0fa;
+  --fact-border: #79506f;
+  --fact-accent: #f3a6cf;
+  --fact-button-text: #231525;
+  --fact-focus: #f3a6cf;
+}
+.curiosity-section {max-width:650px;margin:4rem auto;padding:1rem;}
+#fact-compact-toggle {display:block;margin:1rem auto;padding:.7rem 1.2rem;border:2px solid var(--link-color);border-radius:999px;background:var(--background-color);color:var(--text-color);font:inherit;cursor:pointer;}
+#fact-compact-toggle[hidden]{display:none}
+@media(max-width:700px){.collage{max-width:100%;height:auto;transform:none!important;margin-top:0}.aboutme{margin:1rem;font-size:1.15rem}.curiosity-section{margin:2rem 1rem}}
+
+/* HW6 shared layout and accessibility */
+*{box-sizing:border-box} [hidden]{display:none!important} main{max-width:70rem;margin:auto;padding:1rem 1.5rem 3rem} header{position:static} nav{justify-content:center;gap:.4rem} footer{padding:1rem} .name,.subtitle,.aboutme{color:var(--text-color)} .aboutme{margin:1rem auto 3rem;max-width:48rem} #intro{padding:1rem} #intro img{transform:none;margin:1rem auto;max-width:100%;height:auto} a{color:var(--link-color)} :root{--link-color:#8a2058;--text-color:#382333} :root[data-theme="dark"]{--link-color:#ffb3d5;--text-color:#f5eaf1} .project-list{list-style:none;padding:0} .project-list li,article,#github{border:1px solid var(--link-color);border-radius:1rem;padding:1rem;margin:1rem 0} select,button{font:inherit;padding:.5rem} :focus-visible{outline:3px solid var(--link-color);outline-offset:3px} @media(max-width:600px){h1{font-size:2rem} main{padding:1rem} nav a{padding:.35rem}}

@@ -1,0 +1,5 @@
+---
+layout: base.njk
+title: Projects
+---
+<h1>Projects</h1><p>Explore my software engineering and research work.</p><p><a href="/explorer/">Filter projects by technology</a> · <a href="#github">Browse public GitHub repositories</a></p><ul class="project-list">{% for project in projects %}<li><h2><a href="/projects/{{ project.slug }}/">{{ project.title }}</a></h2><p>{{ project.summary }}</p></li>{% endfor %}</ul><section id="github"><h2>Public GitHub repositories</h2><p>Recruiters can inspect my public code and sort repositories to find recent work.</p><label id="sort-label" hidden>Sort repositories <select id="repo-sort"><option value="updated">Recently updated</option><option value="stars">Most starred</option></select></label><github-repos sort="updated"></github-repos><p>Direct access: <a href="https://github.com/kenia-roman?tab=repositories">My GitHub repositories</a>.</p><noscript><p>Live repository results require JavaScript. Use the GitHub link above instead.</p></noscript></section><script src="/github.js" defer></script>

@@ -1,0 +1,5 @@
+---
+layout: base.njk
+title: Project Explorer
+---
+<h1>Project Explorer</h1><p>Filter projects by technology.</p><p><a href="/projects/">Browse all projects without the explorer</a></p><div id="app" hidden><form id="filter"><label>Technology <select name="language" required><option value="All">All</option><option>TypeScript</option><option>Python</option></select></label><button>Find projects</button></form><p id="status" role="status"></p><section id="results" hidden><h2 tabindex="-1" id="result-title">Results</h2><ul id="matches"></ul><button id="back" type="button">Change filter</button></section></div><noscript><p>JavaScript is required for filtering; use the project index instead.</p></noscript><script type="application/json" id="project-data">{{ projects | dump | safe }}</script><script src="/explorer.js" defer></script>
